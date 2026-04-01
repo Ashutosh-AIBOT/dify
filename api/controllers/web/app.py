@@ -22,6 +22,8 @@ from . import web_ns
 from .error import AppUnavailableError
 from .wraps import WebApiResource
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 

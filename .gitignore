@@ -107,7 +107,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .env-local
 .venv
 env/
@@ -201,7 +200,6 @@ sdks/python-client/build
 sdks/python-client/dist
 sdks/python-client/dify_client.egg-info
 
-.vscode/*
 !.vscode/launch.json.template
 !.vscode/README.md
 api/.vscode
@@ -242,3 +240,7 @@ scripts/stress-test/reports/
 
 # Code Agent Folder
 .qoder/*
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

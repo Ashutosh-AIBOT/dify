@@ -30,6 +30,8 @@ else:
 
     from app_factory import create_app
 
+import utils.transport
+import utils.session
     app = create_app()
     celery = cast("Celery", app.extensions["celery"])
 
